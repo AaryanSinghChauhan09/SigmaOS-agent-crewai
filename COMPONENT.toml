@@ -7,3 +7,9 @@ tier = 4
 [capabilities]
 contract_version = "1.0.0"
 principles = ["DRY", "KISS", "SOLID", "Arrange-Act-Assert", "Pristine-Sources", "Minimal-Kernel"]
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-herdr"
+date = "2026-12-07"
+note = "Identical 128-line Supervisor scaffold consolidated into SigmaOS-herdr (working implementation); repo archived (reversible via unarchive)."
