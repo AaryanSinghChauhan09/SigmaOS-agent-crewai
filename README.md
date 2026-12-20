@@ -1,6 +1,6 @@
 # SigmaOS-agent-crewai
 
-GitHub description is a placeholder; component scope remains unclassified.
+CrewAI workflow integration.
 
 - **Category:** System Services
 - **Engine:** service_daemon
