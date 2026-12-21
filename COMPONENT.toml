@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-agent-crewai"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub — consolidated into SigmaOS-herdr"
 version = "0.1.0"
 tier = 4
 
