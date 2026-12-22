@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CrewAI workflow integration.
+- **Description:** Scaffold stub — consolidated into SigmaOS-herdr
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-agent-crewai` · Version `0.1.0` · Kind `service_daemon` · Category `System Services`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
